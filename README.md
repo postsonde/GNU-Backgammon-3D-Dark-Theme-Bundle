@@ -61,7 +61,7 @@
 If you want all 17 themes available immediately in your `~/.gnubg/boards.xml`:
 
 ```bash
-git clone https://github.com/postsonde/gnubg-3D-dark-theme-bundle
+git clone https://github.com/postsonde/gnubg-3D-dark-theme-bundle.git
 cd gnubg-3D-dark-theme-bundle
 
 # Backup existing boards.xml (if present)
