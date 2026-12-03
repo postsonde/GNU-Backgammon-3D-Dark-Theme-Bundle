@@ -46,19 +46,26 @@
 
 ### Option 1: Download Release Archive (`.tar.gz`) & Import via GUI
 1. Download `gnubg-3D-postsonde-dark-theme-bundle.tar.gz` from the **[Releases](../../releases)** page and extract it:
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+   
    ```bash
    tar -xzvf gnubg-3d-dark-themes-v1.0.tar.gz
    ```
-2. Open **GNU Backgammon**.
-3. Go to **Settings → Board Appearance...** (`Einstellungen → Brett-Darstellung...`).
-4. Click **Import...** (`Importieren...`) and select any `.xml` file from the extracted folder.
-5. Switch freely between **3D** and **2D** display modes — every palette is tuned for both.
-6. Click **Save** (`Speichern`) to keep the theme permanently.
+3. Open **GNU Backgammon**.
+4. Go to **Settings → Board Appearance...** (`Einstellungen → Brett-Darstellung...`).
+5. Click **Import...** (`Importieren...`) and select any `.xml` file from the extracted folder.
+6. Switch freely between **3D** and **2D** display modes — every palette is tuned for both.
+7. Click **Save** (`Speichern`) to keep the theme permanently.
 
 ---
 
 ### Option 2: Clone Repository & Import All Themes at Once (Linux / macOS)
 If you want all 17 themes available immediately in your `~/.gnubg/boards.xml`:
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
 ```bash
 git clone https://github.com/postsonde/gnubg-3D-dark-theme-bundle.git
