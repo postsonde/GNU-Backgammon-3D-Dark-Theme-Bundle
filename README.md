@@ -1,9 +1,10 @@
 # 🎲🎲 GNU Backgammon (╰•̀ω•́╯) 2D & 3D postsonde Dark Theme Bundle
-> **⚡ RAW INTERFACE // postsonde·**  
+> **⚡ RAW INTERFACE // postsonde·**
+>  A curated collection of **17 custom dark mode board themes** for **GNU Backgammon (`gnubg`)** — crafted for high contrast, low eye strain, and vibrant lighting. 
 
 ![GNU Backgammon 3D Dark Themes Preview](preview-3d.gif)
 
-> A curated collection of **17 custom dark mode board themes** for **GNU Backgammon (`gnubg`)** — crafted for high contrast, low eye strain, and vibrant lighting. <br> 
+<br> 
 > **Works seamlessly in both 3D OpenGL and classic 2D board modes!**
 
 
