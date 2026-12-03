@@ -5,6 +5,7 @@
 ![GNU Backgammon 3D Dark Themes Preview](preview-3d.gif)
 
 <br> 
+
 > **Works seamlessly in both 3D OpenGL and classic 2D board modes!**
 
 
